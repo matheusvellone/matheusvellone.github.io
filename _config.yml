@@ -1,0 +1,11 @@
+# Only the blog post is still published here. Every other address redirects to matheus.id.
+exclude:
+  - README.md
+  - Welcome file.md
+  - docs/index.md
+  - docs/about.md
+  - docs/blog.md
+  - package.json
+  - package-lock.json
+  - node_modules
+  - vendor
